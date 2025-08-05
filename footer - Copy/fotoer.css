@@ -1,0 +1,131 @@
+:root {
+  --pink: #ff7eb9;
+  --text-color: #444;
+  --background: #fdf6f9;
+}
+
+/* Footer */
+.footer {
+  background: #fff;
+  border-top: 6px solid var(--pink);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  margin-top: 9rem;
+  padding: 5rem 4rem;
+}
+
+/* Top Footer */
+.top-footer {
+  width: 100%;
+  padding: 5rem 6rem;
+  background: #fff;
+}
+
+.top-footer .box-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  max-width: 1400px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+.top-footer .box {
+  flex: 1 1 450px;
+  min-width: 350px;
+  padding: 5rem;
+}
+
+.top-footer .box h2 {
+  font-size: 2.5rem;
+  color: var(--pink);
+  margin-bottom: 5rem;
+}
+
+.top-footer .box a {
+  display: block;
+  font-size: 1.6rem;
+  color: var(--text-color);
+  margin: 7rem 0;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.top-footer .box a i {
+  margin-right: 0.7rem;
+  color: var(--pink);
+}
+
+.top-footer .box a:hover {
+  color: var(--pink);
+  transform: translateX(6px);
+}
+
+/* About Footer */
+.about-footer {
+  width: 100%;
+  background: var(--background);
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.about-footer h2 {
+  font-size: 3rem;
+  color: var(--text-color);
+  margin-bottom: 1.5rem;
+}
+
+.about-footer h2 span {
+  color: var(--pink);
+}
+
+.about-footer p {
+  font-size: 1.8rem;
+  max-width: 900px;
+  margin: 0 auto;
+  line-height: 1.9;
+  color: var(--text-color);
+}
+
+.about-footer p span {
+  color: var(--pink);
+  font-weight: bold;
+}
+
+/* Credit */
+.footer .credit {
+  text-align: center;
+  padding: 9rem;
+  font-size: 1.5rem;
+  color: #777;
+  border-top: 1px dashed #ddd;
+}
+
+.footer .credit span {
+  font-weight: bold;
+  color: var(--pink);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .top-footer .box-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 5rem;
+  }
+  
+  .top-footer .box h2 {
+    font-size: 9rem;
+  }
+  
+  .top-footer .box a {
+    font-size: 4rem;
+  }
+  
+  .about-footer h2 {
+    font-size: 5rem;
+  }
+  
+  .about-footer p {
+    font-size: 5rem;
+  }
+}

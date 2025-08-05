@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Sellers</title>
+  <link rel="stylesheet" href="best.css">
+</head>
+<body>
+  <section class="best-sellers">
+    <h2>Best Sellers</h2>
+    
+    <div class="products">
+      <div class="product-card">
+        <img src="https://i.pinimg.com/736x/6f/31/01/6f310110a27a6163a9255560c37f8868.jpg" alt="Honey Lip Oil">
+        <h3>Gisou - Honey Infused Lip Oil (NUDE)</h3>
+        
+      </div>
+      <div class="product-card">
+        <img src="WhatsApp Image 2025-04-23 at 23.56.11_7f1a8bb8.jpg" alt="Skincare Set by laikou">
+        <h3>  Skincare Set by laikou</h3>
+      </div>
+      <div class="product-card">
+        <img src="WhatsApp Image 2025-04-23 at 23.56.10_0549c393.jpg" alt="Watermelon Glow">
+        <h3>Watermelon Glow PHA+ BHA pore-Tight Toner</h3>
+      </div>
+      <div class="product-card">
+        <img src="https://i.pinimg.com/736x/f7/e7/e7/f7e7e7df2bac6904d7eb5075aec226fa.jpg" alt="Cherry Blossom Body Wash">
+        <h3>Bath & Body Works - Japanese Cherry Blossom Body Wash</h3>
+      </div>
+      <div class="product-card">
+        <img src="WhatsApp Image 2025-04-23 at 23.56.10_815289c3.jpg" alt="Australian pink clay">
+        <h3>Australian pink clay Skincare set</h3>
+      </div>
+      <div class="product-card">
+        <img src="https://i.pinimg.com/736x/14/22/12/14221250b2b967806097d4d333922448.jpg" alt="Overnight Sleep Mask">
+        <h3>Skin Proud - Sleep Hero Overnight Sleep Mask</h3>
+      </div>
+      <div class="product-card">
+        <img src="https://i.pinimg.com/736x/c1/7b/dc/c17bdccd11057814b3313ea826004d1f.jpg" alt="Lip Sleeping Mask">
+        <h3>Laneige - Lip Sleeping Mask (BERRY)</h3>
+      </div>
+      <div class="product-card">
+        <img src="https://i.pinimg.com/736x/4f/af/e1/4fafe1714727703117b529e37584a244.jpg" alt="Happy Bath - I'm So Rosy Body Wash">
+        <h3>Happy Bath - I'm So Rosy Body Wash</h3>
+      </div>
+      <div class="product-card">
+        <img src="https://i.pinimg.com/736x/e2/86/4f/e2864f4054769ff38361c72beace410e.jpg" alt="Rosewater Toner">
+        <h3>Heritage Store - Rosewater Toner Moistrizing Essential</h3>
+      </div>
+      <div class="product-card">
+        <img src="https://i.pinimg.com/736x/10/41/32/1041327afc30a44e37c94cef9397e3c3.jpg" alt="Pink Salt Body Scrub">
+        <h3>Body Scrub - Pink Salt & AHA BHA</h3>
+      </div>
+      <div class="product-card">
+        <img src="https://i.pinimg.com/736x/33/3f/a4/333fa45b3b4b51c04eef19a0cc023ff2.jpg" alt="Detox Face Cleanser">
+        <h3>Ouai - Detox Face Cleanser</h3>
+      </div>
+     
+     
+    </div>
+
+    <!-- إضافة الأسهم -->
+    <button class="arrow-btn arrow-left">&#8592;</button>
+    <button class="arrow-btn arrow-right">&#8594;</button>
+  </section>
+
+  <script>
+    const leftArrow = document.querySelector('.arrow-left');
+    const rightArrow = document.querySelector('.arrow-right');
+    const productsContainer = document.querySelector('.products');
+    let scrollAmount = 0;
+
+    leftArrow.addEventListener('click', () => {
+      scrollAmount -= 320;
+      if (scrollAmount < 0) scrollAmount = 0;
+      productsContainer.scrollTo({
+        left: scrollAmount,
+        behavior: 'smooth'
+      });
+    });
+
+    rightArrow.addEventListener('click', () => {
+      scrollAmount += 320;
+      if (scrollAmount > productsContainer.scrollWidth - productsContainer.clientWidth) {
+        scrollAmount = productsContainer.scrollWidth - productsContainer.clientWidth;
+      }
+      productsContainer.scrollTo({
+        left: scrollAmount,
+        behavior: 'smooth'
+      });
+    });
+  </script>
+</body>
+</html>

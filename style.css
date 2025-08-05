@@ -1,0 +1,266 @@
+:root {
+    --pink: #c22571;
+    --text-color: #333;
+    --background: #f7f7f7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: .2s linear;
+}
+
+html {
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+}
+
+section {
+    padding: 2rem 9%;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    background: #000000;
+    color: #fff;
+    padding: .9rem 3.5rem;
+    cursor: pointer;
+    font-size: 1.7rem;
+}
+
+.btn:hover {
+    background: var(--pink);
+}
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: #fff;
+    padding: 2rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+    font-size: 3rem;
+    color: #020000;
+    font-weight: bolder;
+}
+
+header .logo span {
+    color: var(--pink);
+}
+
+header .navbar a {
+    font-size: 2rem;
+    padding: 0 1.5rem;
+    color: #080101;
+}
+
+header .navbar a:hover {
+    color: var(--pink);
+}
+
+header .icons a {
+    font-size: 2.5rem;
+    color: #333;
+    margin-left: 1.5rem;
+}
+
+header .icons a:hover {
+    color: var(--pink);
+}
+
+header #toggler {
+    display: none;
+}
+
+header .fa-bars {
+    font-size: 3rem;
+    color: #333;
+    border-radius: .5rem;
+    padding: .5rem 1.5rem;
+    cursor: pointer;
+    border: .1rem solid rgba(0, 0, 0, .3);
+    display: none;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background: url('images/WhatsApp\ Image\ 2025-04-27\ at\ 21.55.48_c2c9606a.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.home .content {
+    max-width: 50rem;
+}
+
+.home .content h3 {
+    font-size: 6rem;
+    color: #000000;
+}
+
+.home .content span {
+    font-size: 5rem;
+    color: #a70d4b;
+    padding: 1rem 0;
+    line-height: 1.5;
+    font-weight: bold;
+}
+
+.home .content p {
+    font-size: 1.5rem;
+    color: #000000;
+    padding: 1rem 0;
+    line-height: 1.5;
+    font-weight: bold;
+}
+
+.heading {
+    text-align: center;
+    font-size: 50px;
+    color: rgb(141, 18, 98);
+}
+
+/* Footer */
+.footer {
+    margin-top: 0 !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+    background: #fff;
+    border-top: 6px solid var(--pink);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    padding: 8rem 5rem;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.footer .box-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 100%;
+    margin: auto;
+    flex-wrap: wrap;
+}
+
+.footer .box {
+    flex: 1 1 45%;
+    min-width: 300px;
+    padding: 3rem;
+}
+
+.footer .box h2 {
+    font-size: 3rem;
+    color: #a70d57;
+    margin-bottom: 2rem;
+}
+
+.footer .box a {
+    display: block;
+    font-size: 2rem;
+    color: var(--text-color);
+    margin: 1.5rem 0;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer .box a i {
+    margin-right: 1rem;
+    color: var(--pink);
+}
+
+.footer .box a:hover {
+    color: #a70d57;
+    transform: translateX(5px);
+}
+
+.footer .credit {
+    text-align: center;
+    padding: 5rem;
+    font-size: 1.5rem;
+    color: #777;
+    border-top: 1px dashed #ddd;
+}
+
+.footer .credit span {
+    font-weight: bold;
+    color: #a70d57;
+}
+
+.about-glow p {
+    font-size: 2rem;
+    color: var(--text-color);
+    margin-top: 2rem;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+}
+
+@media (max-width: 768px) {
+    .footer .box-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 4rem;
+    }
+
+    .footer .box h2 {
+        font-size: 4rem;
+    }
+
+    .footer .box a {
+        font-size: 2.5rem;
+    }
+
+    .footer .credit {
+        font-size: 1.3rem;
+    }
+
+    .home .content h3 {
+        font-size: 4rem;
+    }
+
+    .home .content span {
+        font-size: 4rem;
+    }
+
+    .home .content p {
+        font-size: 1.2rem;
+    }
+}
+
+/* About Section */
+.about-glow {
+    padding: 5rem 5%;
+    background-color: var(--background);
+    text-align: center;
+}
+
+.about-glow h2 {
+    font-size: 4rem;
+    color: #a70d57;
+}
+
+.about-glow p {
+    font-size: 2rem;
+    color: var(--text-color);
+    margin-top: 2rem;
+    line-height: 1.8;
+}
